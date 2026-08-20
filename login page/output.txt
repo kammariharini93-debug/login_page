@@ -1,0 +1,3 @@
+Time=0  | Password=    0 | Login=0 | Success=0 | Failed=0
+Time=20 | Password= 1234 | Login=1 | Success=1 | Failed=0
+Time=40 | Password= 5678 | Login=1 | Success=0 | Failed=1
